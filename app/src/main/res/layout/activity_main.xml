@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Фото → GPX Конвертер (Offline)"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnPickImage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Выбрать фото с координатами" />
+
+        <ImageView
+            android:id="@+id/ivPreview"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginTop="8dp"
+            android:scaleType="centerInside"
+            android:background="#EFEFEF"
+            android:contentDescription="Предпросмотр фото" />
+
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:text="Статус: выберите изображение из галереи"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/etRawText"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:layout_marginTop="8dp"
+            android:gravity="top|start"
+            android:hint="Распознанный текст (можно править вручную)..."
+            android:inputType="textMultiLine"
+            android:textSize="14sp" />
+
+        <CheckBox
+            android:id="@+id/cbLoopRoute"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Сделать замкнутый маршрут (1-я точка = старт и финиш)" />
+
+        <Button
+            android:id="@+id/btnSaveGpx"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="2. Сохранить GPX в Загрузки (Downloads)" />
+
+        <Button
+            android:id="@+id/btnShareGpx"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="3. Открыть в OsmAnd / Organic Maps / Locus" />
+
+    </LinearLayout>
+</ScrollView>
